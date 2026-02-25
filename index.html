@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>For My Love ❤️</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- INTRO SCREEN -->
+    <div id="intro" class="screen">
+      <h1>Hey Beautiful 💖</h1>
+      <p>I made something special for you...</p>
+      <button onclick="showPassword()">Open It ✨</button>
+    </div>
+
+    <!-- PASSWORD SCREEN -->
+    <div id="passwordScreen" class="screen hidden">
+      <h2>Enter Your Cute Nickname 🥰</h2>
+      <input type="password" id="passwordInput" />
+      <button onclick="checkPassword()">Unlock ❤️</button>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="mainContent" class="hidden">
+      <section class="timeline">
+        <h2>Our Beautiful Journey 💖</h2>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <h3>💬 Our First Realtionship Chat</h3>
+            <p>
+              That day we started talking… I didn’t know you would become my
+              whole world.
+            </p>
+            <span class="date">📅 29 january 2025</span>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <h3>📞 Our First Call</h3>
+            <p>
+              Hearing your voice for the first time was the best sound of my
+              life.
+            </p>
+            <span class="date">📅 19 january 2024</span>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <h3>💕 Our First Meeting</h3>
+            <p>
+              Seeing you in person made my heart skip a beat. I knew you were
+              special.
+            </p>
+            <span class="date">📅 26 February 2025</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <h2>Our Memories 📸</h2>
+        <img src="WhatsApp Image 2026-02-25 at 20.00.16.jpeg" alt="her photo" />
+      </section>
+
+      <section class="final">
+        <h1>Happy Birthday My Love 🎂💖</h1>
+        <p>You are my forever and always ✨</p>
+        <button onclick="showLetter()">Read My Letter 💌</button>
+      </section>
+    </div>
+
+    <!-- LOVE LETTER POPUP -->
+    <div id="letter" class="hidden letterBox">
+      <h2>My Love Letter ❤️</h2>
+      <p>
+        PLEASE MESSAGE KO PURA READ KRNA YEH AKHRI MESSAGE HAI🙏. chikki maine
+        jane anjane me tumahara jo bhi bura kia hai or jo bhi galt bola gai uske
+        liye ho sake to mujhe maaf kr dena beta mujhe sach me nhi pta tha ki
+        mere manvendra ko call message krne se humara rishta khatam ho jaega
+        vrna mai kbhi esa nhi krta or haa tumhare papa mammi ki respect hmesa
+        krta tha mai or hmesa kruga bs i wish tum hmesha khush raho mere side.
+        se yeh akhri wish or message hai apke liye or ha tum sach bolti thi
+        gusse me hi shi but shi bola tumne ki meri koi aukad apke barabar khade
+        hone ki bhi nhi hai sach hai yeh or aj mai us mod pr hu jaha koi nhi hai
+        mere pass na paisa or na pyar i wish tm hmesa khush rho Bhagwan tmko
+        khush rkhe or jo tm chaho apni life me vo pao or congratulations 🎉 for
+        new beginning of your life . or haa tension mt lena itna kamjor nhi hu
+        ki mar jauga but ha mai hmesa tmhe pyar kruga or aj ke bad tmhe mera
+        call message receive nhi hoga koi problem ho to kisi or ke number se
+        please call krna ek bar or haa pareshan mt hona bhaut jldi sb shi ho
+        jaega VO KEHTE HAI NA LIFE KHELTI BHI UNKE SATH HAI JO KHILADI BEHTARIN
+        HOTE HAI " Wish you many many returns of the day "i love you chunnu
+        beta..."
+      </p>
+      <button onclick="closeLetter()">Close 💕</button>
+    </div>
+
+    <audio id="music" src="music/song.mp3"></audio>
+
+    <script src="script.js">
+              function showPassword() {
+        document.getElementById("intro").classList.add("hidden");
+        document.getElementById("passwordScreen").classList.remove("hidden");
+      }
+
+      function checkPassword() {
+        const password = document.getElementById("passwordInput").value;
+
+        if (password.toLowerCase() === "chikki") { // change to her nickname
+          document.getElementById("passwordScreen").classList.add("hidden");
+          document.getElementById("mainContent").classList.remove("hidden");
+
+          const music = document.getElementById("music");
+          music.play().catch(() => {});
+        } else {
+          alert("Wrong nickname 😜 Try again!");
+        }
+      }
+
+      function showLetter() {
+        document.getElementById("letter").classList.remove("hidden");
+      }
+
+      function closeLetter() {
+        document.getElementById("letter").classList.add("hidden");
+      }
+    </script>
+  </body>
+</html>
